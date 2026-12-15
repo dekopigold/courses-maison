@@ -23,7 +23,7 @@ Pour partager avec la maison : sur un premier téléphone, Réglages → **Crée
 
 ## Foyer partagé (Firebase)
 
-- Projet Firebase gratuit (offre Spark) : connexion **anonyme** activée, base **Firestore**, domaines `assimeto.pages.dev` et `alexcruss.github.io` autorisés.
+- Projet Firebase gratuit (offre Spark) : connexion **anonyme** activée, base **Firestore**, domaines `assimeto.pages.dev` et `dekopigold.github.io` autorisés.
 - Les règles de sécurité sont dans [firestore.rules](firestore.rules) : à recoller dans la console (Firestore → Règles → Publier) après chaque modification.
 - La configuration web du projet est dans `js/firebase-config.js` (valeurs publiques, la sécurité vient des règles). Avec `null`, l'appli reste sur le téléphone.
 - Synchronisation (`js/sync.js`) : chaque téléphone garde ses données et envoie ses modifications ; la version la plus récente (`majLe`) gagne, et les règles refusent d'écraser une version plus récente.

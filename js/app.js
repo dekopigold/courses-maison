@@ -68,7 +68,7 @@ function bienvenue() {
 // Les données passent par le foyer partagé, car chaque adresse a son propre stockage.
 const NOUVELLE_ADRESSE = 'https://assimeto.pages.dev/';
 function demenagement() {
-  if (location.hostname !== 'alexcruss.github.io') return;
+  if (location.hostname !== 'dekopigold.github.io') return;
   const f = foyer();
   feuille({
     titre: 'ASSIMETO déménage',

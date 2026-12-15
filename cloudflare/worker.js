@@ -24,7 +24,7 @@ const MOYENS = { flooz: 'Flooz', tmoney: 'T-Money' };
 const PROJET_FIREBASE = 'assimetoassimeto';
 const ORIGINES = [
   'https://assimeto.pages.dev',
-  'https://alexcruss.github.io',
+  'https://dekopigold.github.io',
   'http://localhost:8124',
   'http://localhost:8125',
 ];
